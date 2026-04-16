@@ -1,0 +1,6 @@
+# WordPress
+/vendor/
+/node_modules/
+*.log
+.DS_Store
+.antigravity/

@@ -1,0 +1,63 @@
+.ahc-widget-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ahc-api-item {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.ahc-api-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.ahc-status-badge {
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 12px;
+    color: white;
+}
+
+.ahc-status-up {
+    background-color: #10b981; /* Green */
+}
+
+.ahc-status-down {
+    background-color: #ef4444; /* Red */
+}
+
+.ahc-api-logs {
+    border-top: 1px solid #f3f4f6;
+    padding-top: 8px;
+}
+
+.ahc-log-stripe {
+    display: flex;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.ahc-log-stripe span {
+    font-size: 11px;
+    padding: 1px 4px;
+    border-radius: 4px;
+    background: #f3f4f6;
+}
+
+.ahc-log-stripe .log-up {
+    color: #059669;
+}
+
+.ahc-log-stripe .log-down {
+    color: #dc2626;
+    font-weight: bold;
+}
